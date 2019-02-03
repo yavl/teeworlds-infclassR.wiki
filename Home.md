@@ -15,6 +15,7 @@ Welcome to the teeworlds-infclassR wiki!
     git clone https://github.com/yavl/teeworlds-infclassR
     cd teeworlds-infclassR
     ../bam-0.4.0/bam # compile the infclass server
+How to set up with MySQL: https://forum.ddnet.tw/viewtopic.php?t=2730
 
 ## Config variables
 The variables are defined here:<br/>
