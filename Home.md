@@ -19,8 +19,8 @@ How to set up with MySQL: https://forum.ddnet.tw/viewtopic.php?t=2730
 
 ## Config variables
 The variables are defined here:<br/>
-[config_variables.h](src/engine/shared/config_variables.h)<br/>
-[variable.h](src/game/variables.h)<br/>
+[config_variables.h](https://github.com/yavl/teeworlds-infclassR/tree/master/src/engine/shared/config_variables.h)<br/>
+[variable.h](https://github.com/yavl/teeworlds-infclassR/tree/master/src/game/variables.h)<br/>
 You can type these commands inside the rcon console (F2) or <br/>
 you can also put them into a file called autoexec.cfg which should be next to your server binary.
 
