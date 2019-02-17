@@ -26,6 +26,7 @@ you can also put them into a file called autoexec.cfg which should be next to yo
 
 ## Maps
 You can create new maps with [TeeUniverse](https://github.com/teeuniverse/teeuniverse)
+[TeeUniverse Documentation](https://docs.google.com/document/d/1GQd6NGBgv8BBRYSPgOBPz3QkecV7jtsYvCpymqtTg30) 
 
 ### .mapinfo
 You can create a map info file with the same name as the map and put it next to it. (e.g. "infc_skull.mapinfo")<br/>
