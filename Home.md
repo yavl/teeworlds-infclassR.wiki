@@ -25,7 +25,7 @@ You can type these commands inside the rcon console (F2) or <br/>
 you can also put them into a file called autoexec.cfg which should be next to your server binary.
 
 ## Maps
-You can create new maps with [TeeUniverse](https://github.com/teeuniverse/teeuniverse)
+You can create new maps with [TeeUniverse](https://github.com/teeuniverse/teeuniverse)<br/>
 [TeeUniverse Documentation](https://docs.google.com/document/d/1GQd6NGBgv8BBRYSPgOBPz3QkecV7jtsYvCpymqtTg30) 
 
 ### .mapinfo
