@@ -2,7 +2,7 @@ Welcome to the teeworlds-infclassR wiki!
 
 ## Compile with Linux
 
-    sudo apt-get install libicu-dev ibmaxminddb0 libmaxminddb-dev git wget # install required stuff
+    sudo apt-get install libicu-dev ibmaxminddb0 libmaxminddb-dev git wget libcurl4-openssl-dev # install required stuff
     mkdir InfClassR # create dir "InfClassR"
     cd InfClassR
     wget https://github.com/matricks/bam/archive/v0.4.0.tar.gz # download bam
