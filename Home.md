@@ -1,11 +1,9 @@
 Welcome to the teeworlds-infclassR wiki!
 
 ## Build manual for Ubuntu / Mint / Debian
-    sudo apt-get install libicu-dev ibmaxminddb0 libmaxminddb-dev git wget libcurl4-openssl-dev libssl-dev # install required stuff
+    sudo apt-get install libicu-dev libmaxminddb-dev git wget libcurl4-openssl-dev libssl-dev # install required stuff
     mkdir InfClassR # create dir "InfClassR"
     cd InfClassR
-    wget https://www.ccoderun.ca/GeoLite2PP/download/geolite2++-0.0.1-2561-amd-64.deb
-    dpkg -i geolite2++-0.0.1-2561-amd-64.deb
     wget https://github.com/matricks/bam/archive/v0.4.0.tar.gz # download bam
     tar -xzf bam-0.4.0.tar.gz # extract bam
     git clone https://github.com/yavl/teeworlds-infclassR # clone repository
