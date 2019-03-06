@@ -1,36 +1,23 @@
 Welcome to the teeworlds-infclassR wiki!
 
-## Compile with Linux
-
-- preparations
-    
-```
+## Build manual for Ubuntu / Mint / Debian
     sudo apt-get install libicu-dev ibmaxminddb0 libmaxminddb-dev git wget libcurl4-openssl-dev libssl-dev # install required stuff
     mkdir InfClassR # create dir "InfClassR"
     cd InfClassR
-    wget https://github.com/matricks/bam/archive/v0.4.0.tar.gz # download bam
-    tar -xzf bam-0.4.0.tar.gz # extract bam
-    cd bam-0.4.0
-    ./make_unix.sh # compile bam
-    cd ..
     wget https://www.ccoderun.ca/GeoLite2PP/download/geolite2++-0.0.1-2561-amd-64.deb
     dpkg -i geolite2++-0.0.1-2561-amd-64.deb
-    git clone https://github.com/yavl/teeworlds-infclassR
+    wget https://github.com/matricks/bam/archive/v0.4.0.tar.gz # download bam
+    tar -xzf bam-0.4.0.tar.gz # extract bam
+    git clone https://github.com/yavl/teeworlds-infclassR # clone repository
+    cd bam-0.4.0
+    ./make_unix.sh # compile bam
+    cp ./bam ../teeworlds-infclassR #copy bam binary into mod folder
+    cd ../teeworlds-infclassR
+    ./bam server_debug # compile server with bam
+    cd bin
+    ./server_d # run InfClass server
 
-```
-- compile server
-```
-    cd teeworlds-infclassR
-    ../bam-0.4.0/bam # compile the infclass server
-```
 How to set up with MySQL: https://forum.ddnet.tw/viewtopic.php?t=2730
-
-## Run server with Linux
-
-```
-    cd bin # can be found in teeworlds-infclassR
-    ./server_d # compile the infclass server
-```
 
 ## Config variables
 The variables are defined here:<br/>
