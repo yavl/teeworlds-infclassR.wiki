@@ -61,7 +61,7 @@ CCharacter *pHit = GameServer()->m_World.IntersectCharacter(m_Pos, To, 0.f, At, 
 
 **Example:**
 ```
-for(CMyWeaponClass* pMyWeapon = (CMyWeaponClass*) GameWorld()->FindFirst(CGameWorld::ENTTYPE_MY_WEAPON); pMyWeapon; pMyWeapon = (CScientistMine*) pMyWeapon->TypeNext())
+for(CMyWeaponClass* pMyWeapon = (CMyWeaponClass*) GameWorld()->FindFirst(CGameWorld::ENTTYPE_MY_WEAPON); pMyWeapon; pMyWeapon = (CMyWeaponClass*) pMyWeapon->TypeNext())
 {
 	// Do something()
 }
