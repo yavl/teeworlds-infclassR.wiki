@@ -10,7 +10,7 @@
 
 **On how to use git:**
 - Before coding anything do a `git pull`
-- If you coded something but forget to download changes on server first, do a `git pull -r`
+- If you coded something but forgot to download changes on server first, do a `git pull -r`
 - No you want to create a feature, create your own branch:  `git checkout -b feature_123`
 - Code something
 - Add the changes to the index: `git add src/*`
