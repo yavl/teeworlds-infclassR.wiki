@@ -3,7 +3,7 @@
 - Use pull requests to ask other people to review your code that is included in a branch
 - Compile and test your code (for crashes) before you upload.
 - Don't push your changes directly into master unless you do a small bugfix.
-- I created a master_dev branch, if features are semi stable, we can merge your feature into it.
+- We created a master_dev branch, if features are semi stable, we can merge your feature into it.
 - Don't rebase your branches if some commits are already uploaded on the server AND if it is likely that someone is working with it. You risk to break their branch and this could lead to loss of their local changes.
 - If you think nobody has yet worked with it, correct the server branch with `git push --force origin feature_123`
 - You can rebase local changes as much as you like.
