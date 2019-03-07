@@ -1,4 +1,4 @@
-* Useful command: 			`grep -inr "Ninja"` to find all occurrences of Ninja in InfClass/src
+* Useful command: 			`git grep -inr "Ninja"` to find all occurrences of Ninja in InfClass/src
 * For character behaviour look into: 	`src/game/server/entities/character.cpp`
 * For weapon behaviour: 		`src/game/server/entities/`
 * For weapon parameters: 		`/src/engine/server/server.cpp, "search: SetFireDelay"`
