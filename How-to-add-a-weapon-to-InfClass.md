@@ -85,7 +85,7 @@ public:
 #endif
 ```
 
-### Write the header file called white-hole.cpp
+### Write the class file called white-hole.cpp
 
 ```
 // to access the GameServer() object:
