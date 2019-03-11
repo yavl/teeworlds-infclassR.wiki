@@ -15,7 +15,8 @@ Welcome to the teeworlds-infclassR wiki!
     cd bin
     ./server_d # run InfClass server
 
-If geolocation has issues deactivate it by bam server_debug nogeolocation=true
+If geolocation has issues deactivate it: `bam server_debug nogeolocation=true`
+
 How to set up with MySQL: https://forum.ddnet.tw/viewtopic.php?t=2730
 
 ## Config variables
