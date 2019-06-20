@@ -100,7 +100,6 @@ It is always good to know which classes exist to have them at hand while coding.
 
 ***
 
-***
 **Tuning parameters for entity behaviour** in game/tuning.h
 
 ```
